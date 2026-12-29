@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5P Fresh Hub &amp; Chicken Shawarma King’s, Jammu</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="progress"></div>
+<section class="hero">
+  <img class="logo" id="logo" alt="">
+  <h1 id="title"></h1><p id="tagline"></p>
+  <div class="switch"><button data-kind="veg">Veg menu</button><button data-kind="nonveg">Non-veg menu</button></div>
+  <img class="float f1" data-speed="-0.25" src="images/pizza.jpg" alt="Pizza">
+  <img class="float f2" data-speed="-0.5" src="images/momos.jpg" alt="Momos">
+  <img class="float f3" data-speed="-0.15" src="images/tandoori.jpg" alt="Tandoori chicken">
+</section>
+<div class="marquee" aria-hidden="true"><div id="m1"></div></div>
+<div class="marquee alt" aria-hidden="true"><div id="m2"></div></div>
+<section class="picks"><h2>House favourites</h2><div class="cards" id="picks"></div></section>
+<nav id="chips"></nav>
+<main id="menu"></main>
+<footer class="reveal"><h2>Come hungry</h2><p id="address"></p><a class="btn" id="call"></a><p id="social"></p></footer>
+<button id="cartBtn" hidden></button>
+<dialog id="cart"><h2>Your order</h2><div id="lines"></div><input id="name" placeholder="Your name"><textarea id="where" placeholder="Address or table number"></textarea><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a> <button class="btn ghost" id="close">Close</button></dialog>
+<script src="menu.js"></script><script src="script.js"></script></body></html>
